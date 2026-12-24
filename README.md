@@ -41,7 +41,7 @@ source venv/bin/activate
 ### 3. Install Dependencies
 Install the required Python packages:
 ```bash
-pip install fastapi uvicorn openai python-dotenv websockets
+pip install -r requirements.txt
 ```
 
 ### 4. Configure Environment Variables
